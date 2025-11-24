@@ -1,3 +1,5 @@
+![Visitor Count](https://komarev.com/ghpvc/?username=apijogodobicho&repo=ApiJogodoBichoCompleta&label=Visitantes&color=brightgreen)[![Telegram](https://img.shields.io/badge/Telegram-@s712957-2CA5E0?style=flat&logo=telegram&logoColor=white)](https://t.me/s712957)
+[![ProtonMail](https://img.shields.io/badge/Email-apijogodobicho@proton.me-8B89CC?style=flat&logo=protonmail&logoColor=white)](mailto:apijogodobicho@proton.me)
 # 🎲 API Completa do Jogo do Bicho
 
 Uma API robusta e completa para gestão de informações do Jogo do Bicho, com recursos avançados de análise, notificações automáticas e interface web integrada.
